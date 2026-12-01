@@ -1,0 +1,12 @@
+Characteristics of a good program:
+1. Correct
+2. Efficiency
+3. Portability
+4. Robust
+
+
+WAP to read an integer and find whether it is even or odd.
+
+Explain - #include <stdio.h>
+
+WAP to read an integer and find whether it is prime or not.

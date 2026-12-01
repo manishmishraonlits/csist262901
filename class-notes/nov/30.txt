@@ -1,0 +1,45 @@
+What is algorithm?
+
+Step 1: Start
+Step 2: Read n
+Step 3: Repeat step 4 for i = 1 to n
+Step 4: Print n, i, n*I
+	[End of For]
+Step 5: Stop
+
+
+Step 1: Start
+Step 3: Set i = 1
+Step 3: Read n
+Step 4: Repeat step 5, 6 while i <= 10
+Step 5: Print n, i, n*I
+Step 6: i = i + 1
+	[End of While]
+Step 7: Stop
+
+
+Syntax
+
+
+HTML
+CSS
+JS
+
+PHP
+MySQL
+
+
+String: Text
+How strings are stored in C, C++ & Java?
+
+C & C++ = Character Array
+C++ & Java = Object
+
+
+
+
+
+
+
+
+
