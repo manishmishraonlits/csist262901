@@ -1,0 +1,5 @@
+WAP to read an integer and display its factors.
+
+factors of 10 = 1, 2, 5, 10
+
+A prime number is a number which has exactly two factors
