@@ -1,0 +1,3 @@
+Algorithmic Complexity
+
+WAP to read an integer (between 1 & 7) and display the name of day corresponding to the given integer.
