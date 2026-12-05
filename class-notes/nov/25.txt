@@ -3,3 +3,13 @@ Concise
 
 1. WAP to read an integer and display its factorial.
 2. WAP to display the terms of Fibonacci Series up to n terms.
+
+
+5! = 5 x 4 x 3 x 2 x 1 = 120
+
+5! = 1 x 2 x 3 x 4 x 5 = 120
+
+a, b, c
+
+abc
+bca
