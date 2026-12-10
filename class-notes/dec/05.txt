@@ -1,1 +1,45 @@
 WAP to read 3 integers and arrange them in ascending order. (Sorting)
+WAP to read 5 integers and arrange them in ascending order. (Sorting)
+WAP to read 10 integers and arrange them in ascending order. (Sorting)
+
+
+a=10 b=30 c=20
+a=10 b=20 c=20
+
+Approach 1:
+if(a>b)
+{
+	t = a;
+	a = b;
+	b = t;
+}
+
+if(b>c)
+{
+	t = b;
+	b = c;
+	c = t;
+}
+
+Limitation: Locked to specific number of variables/numbers
+
+Approach 2:
+if(a < b && b < c)
+	printf("%d, %d, %d", a, b, c);
+else if(a < c && c < b)
+	printf("%d, %d, %d", a, c, b);
+
+3! = 3 x 2 x 1 = 6
+5! = 120
+6! = 720
+
+Limitations: Locked to specific number of variables/numbers
+
+
+We need a variable whose which can store multiple values.
+
+a = l * b
+
+
+
+
