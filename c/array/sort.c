@@ -9,7 +9,7 @@ int main(void)
     printf("Enter the number of elements [max:%d]: ", MAX);
     scanf("%d", &n);
 
-    if(n > 10)
+    if (n > 10)
     {
         printf("Array Index Out of Bound!");
         return 0;
@@ -17,16 +17,16 @@ int main(void)
 
     printf("Enter %d integers below:\n", n);
 
-    for(int i=0; i<n; i++)
+    for (int i = 0; i < n; i++)
     {
         scanf("%d", &arr[i]);
     }
 
-    for(int i=0; i<n-1; i++)
+    for (int i = 0; i < n - 1; i++)
     {
-        for(int j=i+1; j<n; j++)
+        for (int j = i + 1; j < n; j++)
         {
-            if(arr[i] > arr[j])
+            if (arr[i] > arr[j])
             {
                 int t = arr[i];
                 arr[i] = arr[j];
@@ -35,9 +35,8 @@ int main(void)
         }
     }
 
-
     printf("The sorted array is:\n");
-    for(int i=0; i<n; i++)
+    for (int i = 0; i < n; i++)
     {
         printf("%d\n", arr[i]);
     }
