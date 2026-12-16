@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int mystrlen(char *str); // Function declaration/prototype
+
+int main(void)
+{
+    char str[100];
+    int l;
+
+    printf("Enter a string: ");
+    scanf("%[^\n]", str);
+
+    l = mystrlen(str);
+
+    printf("The string %s has %d characters.", str, l);
+
+    return 0;
+}
+
+int mystrlen(char *str)
+{
+    int i= 0;
+    while (str[i] != '\0')
+    {
+        i++;
+    }
+    return i;
+}
