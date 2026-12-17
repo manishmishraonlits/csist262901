@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int mystrlen(char *str); // Function declaration/prototype
+int mystrlen(const char *str); // Function declaration/prototype
 
 int main(void)
 {
@@ -17,7 +17,7 @@ int main(void)
     return 0;
 }
 
-int mystrlen(char *str)
+int mystrlen(const char *str)
 {
     int i= 0;
     while (str[i] != '\0')

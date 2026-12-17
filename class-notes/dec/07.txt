@@ -1,0 +1,8 @@
+07-12-2026
+----------
+
+Array: A collection of elements of similar types.
+
+WAP to read n integers and sort them in ascending.
+
+DRY: Don't Repeat Yourself
