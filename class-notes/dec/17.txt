@@ -1,0 +1,30 @@
+Proto - First
+type - 
+
+Protozoa
+
+What is size_t?
+
+If int was already there then what was the need of size_t?
+
+
+WAP to read an amount in figures and display it in words.
+
+Eg.
+
+Enter an amount in figures: 1194
+
+The amount in words is : One Thousand One Hundred Ninety Four Only
+
+char* figures_to_words(float amount);
+
+
+Student Marksheet
+---------------------------
+Name:
+Class:
+---------------------------
+Hindi | Mathematics |
+
+      |             |
+---------------------------
