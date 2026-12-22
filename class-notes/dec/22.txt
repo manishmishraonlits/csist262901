@@ -1,0 +1,15 @@
+void fun1(void);			// Category 1
+void fun2(int arg1, float arg2);	// Category 2
+int fun3(char *str);			// Category 3
+int fun4(void);				// Category 4
+
+Pure Function: 
+
+
+List down 2-2 examples for each of the above categories of function from C's standard
+library.
+
+1. Design a function that accepts two integers and swaps them. Also write a main() function to test it.
+
+2. Design a function that returns value of 'n' raised to power 'p'; Accept the value of n
+and p as arguments. Also design a main() function to test it.
