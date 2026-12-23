@@ -1,0 +1,24 @@
+Call by Value
+Call by Reference
+
+Pointer: Pointer is a special variable which stores address of program elements as its value.
+
+int a = 10;     // -2000000000 to 2000000000
+char c = '$'    // -128 to 127
+
+
+int *p = &a;
+
+
+ASCII - 7-bit - 128
+      - 8-bit - 256
+
+Decimal
+Binary
+Octal
+Hexa-decimal
+
+65 - 
+
+
+WAP to read an integer in decimal base and convert it into binary base.
